@@ -1,0 +1,62 @@
+/* ===== Top navigation styling ===== */
+.topbar {
+    position: sticky;
+    top: 0;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    z-index: 50;
+}
+
+/* Nav layout */
+.nav {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    gap: 18px;
+    padding: 14px 20px;
+}
+
+/* Fancy links */
+.navlink {
+    position: relative;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 6px 10px;
+    color: #5b21b6; /* purple */
+    transition: color 0.25s ease;
+}
+
+.navlink::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -3px;
+    height: 2px;
+    background: linear-gradient(90deg, #7c3aed, #a78bfa);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.25s ease;
+    border-radius: 2px;
+}
+
+.navlink:hover {
+    color: #7c3aed;
+}
+
+.navlink:hover::after {
+    transform: scaleX(1);
+}
+
+/* Active link */
+.navlink--active {
+    color: white;
+    background: linear-gradient(90deg, #7c3aed, #8b5cf6);
+    padding: 6px 14px;
+    border-radius: 999px;
+    box-shadow: 0 3px 8px rgba(124, 58, 237, 0.25);
+}
+
+.navlink--active::after {
+    display: none;
+}
